@@ -23,10 +23,12 @@ cd MultipleLocalAuth
 git checkout v3.0.0^0
 ```
 
-Para habilitar o plugin, abra o arquivo dev/config.d/plugins.php e adicione-o à lista de plugins. Basta incluir a linha abaixo dentro do array de plugins:
+Para habilitar o plugin, abra o arquivo `dev/config.d/plugins.php` e adicione-o à lista de plugins.<br>
+Basta incluir a linha abaixo dentro do array de plugins:
 
 ```bash
 'MultipleLocalAuth' => ['namespace' => 'MultipleLocalAuth']
 ```
 
-Por fim, modifique o arquivo dev/config.d/auth.php. Comente o provider Fake e descomente o provider do MultipleLocalAuth.
+Por fim, modifique o arquivo `dev/config.d/auth.php`.<br>
+Comente o provider Fake e descomente o provider do MultipleLocalAuth.
