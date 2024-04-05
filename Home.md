@@ -23,4 +23,4 @@ Em seguida, basta usar o script
 ### FAQ
 - **Como habilitar MultipleLocalAuth?**
 
-	> Para habilitar o MultipleLocalAuth, você pode seguir os passos descritos na nossa documentação oficial do .[MultipleLocalAuth](MultipleLocalAuth)
+	> Para habilitar o MultipleLocalAuth, você pode seguir os passos descritos na nossa documentação oficial do [plugin](MultipleLocalAuth).
