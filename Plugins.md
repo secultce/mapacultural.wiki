@@ -2,7 +2,7 @@
 
 ## Lista de Plugins
 
-* MultipleLocalAuth 
+* [MultipleLocalAuth](MultipleLocalAuth) 
 
 ## Como instalar
 
