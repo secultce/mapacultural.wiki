@@ -5,7 +5,7 @@
 | -10 | Trash | Quando um registro é excluido, onde na verdade ele é apenas alterado no banco de dados | * |
 | -9 | Disabled | ? | * |
 | -6 | RegistrationRejected | ? | `OpportunityAgentRelation` |
-| -5 | Registration | ? | `OpportunityAgentRelation` |
+| <span style="color: #efbab8;">-5</span> | Registration | ? | `OpportunityAgentRelation` |
 | -5 | Pending | ? | `SpaceRelation` || -2 | Invited | ? | `Agent` |
 | -2 | Archived | ? | `Seal` |
 | -1 | Related | ? | * |
